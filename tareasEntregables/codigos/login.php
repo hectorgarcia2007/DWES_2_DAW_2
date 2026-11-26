@@ -1,6 +1,6 @@
 <?php
-if ($_POST["enviar"]) {
-    session_start();
+session_start();
+if (isset($_POST["enviar"])) {
     $_SESSION["usuario"] = $_POST["usuario"];
 }
 
