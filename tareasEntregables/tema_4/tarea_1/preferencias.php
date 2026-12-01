@@ -12,6 +12,7 @@
 
 <body class="bg-secondary">
     <?php
+    $setPreferencias = false;
     if (isset($_POST["establecer"])) {
         session_start();
         $preferencias = [
@@ -20,8 +21,7 @@
             "zonaHora" => $_POST["zonaHora"]
         ];
         $_SESSION["preferencias"] = $preferencias;
-        header('Location:mostrar.php');
-        exit;
+        $setPreferencias = true;
     } else if (isset($_POST["mostrar"])) {
         header('Location:mostrar.php');
         exit;
@@ -29,7 +29,20 @@
     ?>
     <div class="card col-6 mx-auto mt-5">
         <div class="card-body p-6">
-
+            <div class="row">
+                <h1>Preferencias Usuario</h1>
+            </div>
+            <?php
+            if ($setPreferencias) {
+            ?>
+                <div class="row">
+                    <p class="text-primary">Preferencias de usuario guardadas.</p>
+                </div>
+            <?php
+            }
+            ?>
+            <div class="row">
+            </div>
             <form method="post" action="">
                 <div class="row">
                     <label for="idioma">Idioma:</label>
