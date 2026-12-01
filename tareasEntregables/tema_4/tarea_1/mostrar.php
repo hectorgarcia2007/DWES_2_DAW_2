@@ -40,30 +40,33 @@
         <?php
         }
         ?>
-        <p><span class="font-weight-bold">Idioma:</span> <?php
-                                                            if ($setPreferencias) {
-                                                                if ($preferencias["idioma"] == "Espanol") {
-                                                                    echo "Español";
-                                                                } else {
-                                                                    echo $preferencias["idioma"];
-                                                                }
-                                                            } else {
-                                                                echo "No establecido";
-                                                            } ?>
+        <p><span class="font-weight-bold">Idioma:</span>
+            <?php
+            if ($setPreferencias) {
+                if ($preferencias["idioma"] == "Espanol") {
+                    echo "Español";
+                } else {
+                    echo $preferencias["idioma"];
+                }
+            } else {
+                echo "No establecido";
+            } ?>
         </p>
-        <p><span class="font-weight-bold">Perfil Publico:</span> <?php
-                                                                    if ($setPreferencias) {
-                                                                        echo $preferencias["perfil"];
-                                                                    } else {
-                                                                        echo "No establecido";
-                                                                    } ?>
+        <p><span class="font-weight-bold">Perfil Publico:</span>
+            <?php
+            if ($setPreferencias) {
+                echo $preferencias["perfil"];
+            } else {
+                echo "No establecido";
+            } ?>
         </p>
-        <p><span class="font-weight-bold">Zona Horaria:</span> <?php
-                                                                if ($setPreferencias) {
-                                                                    echo $preferencias["zonaHora"];
-                                                                } else {
-                                                                    echo "No establecido";
-                                                                } ?>
+        <p><span class="font-weight-bold">Zona Horaria:</span>
+            <?php
+            if ($setPreferencias) {
+                echo $preferencias["zonaHora"];
+            } else {
+                echo "No establecido";
+            } ?>
         </p>
         <div class="row d-flex justify-content-center">
             <form method="post">
