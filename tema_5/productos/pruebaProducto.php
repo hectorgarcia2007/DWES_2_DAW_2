@@ -14,4 +14,5 @@ $nuevoProducto->muestraCod();
 $nuevoProducto->muestraTodo();
 */
 var_dump($nuevoProducto);
+echo "<p></p>";
 var_dump($nuevoProducto2);
