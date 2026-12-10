@@ -1,6 +1,6 @@
 <?php
 // 1. Conexión utilizando programación orientada a objetos
-$conexion = new mysqli('localhost', 'gestoor', 'secreto', 'proyecto');
+$conexion = new mysqli('localhost', 'gestor', 'secreto', 'proyecto');
 echo "<h3>Conexión orientada a objetos</h3>";
 echo "Versión del servidor: " . $conexion->server_info;
 $conexion->close();
