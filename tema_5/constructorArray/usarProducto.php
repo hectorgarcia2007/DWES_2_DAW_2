@@ -1,13 +1,13 @@
 <?php
-require_once("tv.php");
-$row = [];
-$row["cod"] = 1;
-$row["nombre"] = "Televisor";
-$row["nombre_corto"] = "TV";
-$row["pvp"] = 100;
-$row["pulgadas"] = 5;
-$row["tecnologia"] = "Televisor";
+require_once("producto.php");
+$row = [
+    "cod" => "TV001",
+    "nombre" => "Samsung Smart TV 55 pulgadas",
+    "nombre_corto" => "Samsung TV 55",
+    "pvp" => 499.99
+];
 
-$t = new TV($row);
+$p = new Producto($row);
 
-$t->muestra();
+$p->muestra();
+var_dump($p);

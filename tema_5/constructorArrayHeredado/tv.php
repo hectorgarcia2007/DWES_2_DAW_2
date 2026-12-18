@@ -6,7 +6,7 @@ class TV extends Producto
     public $tecnologia;
     public function __construct($row)
     {
-        parent::__construct($row); //llama al constructor de la clase padre
+        parent::__construct($row); //llama al constructor padre
         $this->pulgadas = $row['pulgadas'];
         $this->tecnologia = $row['tecnologia'];
     }

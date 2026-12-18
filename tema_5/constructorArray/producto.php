@@ -14,6 +14,6 @@ class Producto
     }
     public function muestra()
     {
-        echo "<p>" . $this->codigo . "</p>";
+        echo "<p>El codigo del producto es: " . $this->codigo . "</p>";
     }
 }
